@@ -1,0 +1,21 @@
+<mvc:View
+    controllerName="naruto.loginpage.controller.UserInfo"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page id="_IDGenPage" title="User Information">
+        <ObjectListItem id="_IDGenObjectListItem1"
+            title="{user>/fullname}"
+            number="{user>/role}"
+            numberUnit="Role">
+
+    <attributes>
+        <ObjectAttribute id="_IDGenObjectAttribute" title="Email" text="{user>/email}" />
+        <ObjectAttribute id="_IDGenObjectAttribute1" title="Phone" text="{user>/phone}" />
+        <ObjectAttribute id="_IDGenObjectAttribute2" title="Username" text="{user>/username}" />
+    </attributes>
+
+</ObjectListItem>
+    </Page>
+
+</mvc:View>

@@ -1,0 +1,43 @@
+<mvc:View controllerName="naruto.loginpage.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:l="sap.ui.layout">
+    
+    <Page id="page" title="Login Page">
+
+        <VBox id="_IDGenVBox" width="100%" height="100%" justifyContent="Center" alignItems="Center">
+
+            <Panel id="_IDGenPanel" width="350px" headerText="Login" class="sapUiMediumMargin">
+
+                <l:HorizontalLayout id="_IDGenHorizontalLayout1" allowWrapping="true" class="sapUiSmallMarginBottom">
+                    <Label id="_IDGenLabel" text="Username:" width="100px" required="true"/>
+                    <Input id="usernameInput" 
+                           placeholder="Enter Username" 
+                           width="200px"
+                           required="true"/>
+                </l:HorizontalLayout>
+
+                <l:HorizontalLayout id="_IDGenHorizontalLayout2" allowWrapping="true" class="sapUiSmallMarginBottom">
+                    <Label id="_IDGenLabel1" text="Password:" width="100px" required="true"/>
+                    <Input id="passwordInput"
+                           placeholder="Enter Password"
+                           type="Password"
+                           width="200px"
+                           required="true"/>
+                </l:HorizontalLayout>
+
+                <Button id="_IDGenButton" text="Login" type="Emphasized"
+                        press="onLoginPress"
+                        width="100%"
+                        class="sapUiSmallMarginTop"/>
+
+                <Text id="errorMessage"
+                      visible="false"
+                      class="sapUiSmallMarginTop sapThemeTextColorCritical" />
+
+            </Panel>
+
+        </VBox>
+
+    </Page>
+</mvc:View>

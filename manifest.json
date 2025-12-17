@@ -1,0 +1,119 @@
+{
+  "_version": "1.76.0",
+  "sap.app": {
+    "id": "naruto.loginpage",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.19.6",
+      "toolsId": "1b26d3dd-12e5-488d-b3cb-42ec61961aca"
+    }
+  },
+
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.143.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "naruto.loginpage.i18n.i18n"
+        }
+      },
+
+      "userdata": {
+        "type": "sap.ui.model.json.JSONModel",
+        "uri": "../model/data.json"
+      }
+    },
+
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "naruto.loginpage.view",
+        "viewPath": "naruto.loginpage.view",
+        "async": true
+      },
+
+      "routes": [
+        {
+          "name": "RouteView1",
+          "pattern": "",
+          "target": ["TargetView1"]
+        },
+        {
+          "name": "UserInfo",
+          "pattern": "userinfo/{username}",
+          "target": ["UserInfo"]
+        }
+      ],
+
+      "targets": {
+        "TargetView1": {
+          "id": "View1",
+          "name": "View1"
+        },
+        "UserInfo": {
+          "id": "UserInfo",
+          "name": "UserInfo"
+        }
+      }
+    },
+
+    "rootView": {
+      "viewName": "naruto.loginpage.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  }
+}

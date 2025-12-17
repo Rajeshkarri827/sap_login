@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password": "Admin@123",
+      "fullname": "Administrator",
+      "email": "admin@example.com",
+      "phone": "9876543210",
+      "role": "Admin"
+    },
+    {
+      "username": "rajesh@gmail.com",
+      "password": "R@jesh#2025",
+      "fullname": "Rajesh Karri",
+      "email": "rajesh@gmail.com",
+      "phone": "9012345678",
+      "role": "User"
+    },
+    {
+      "username": "john",
+      "password": "John@123",
+      "fullname": "John Doe",
+      "email": "john@example.com",
+      "phone": "9876501234",
+      "role": "User"
+    }
+  ]
+}
